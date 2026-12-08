@@ -1,3 +1,7 @@
+<img width="1080" height="2400" alt="WhatsApp Image 2026-12-08 at 18 46 24" src="https://github.com/user-attachments/assets/7f0b0dce-e13d-4f49-ad60-e098001032b1" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-08 at 18 46 25" src="https://github.com/user-attachments/assets/54fddd69-d219-4acf-b9b8-d88fe68a9948" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-08 at 18 46 25 (1)" src="https://github.com/user-attachments/assets/3ab1ea3f-7490-49c4-97c1-8377a7f78d76" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-08 at 18 46 26" src="https://github.com/user-attachments/assets/44331c02-59ac-40ec-a802-b79d7e52c647" />
 # 021 Trading App (Flutter)
 
 Simulated trading app: **Watchlist**, **Live Prices**, **Buy/Sell Ticket**, **Holdings**.
@@ -64,3 +68,8 @@ Dependency rule: presentation -> domain <- data. Blocs only use use cases.
 3. Tap a row -> ticket: watch LTP/value move, try 0, -1, 1.5, too-large buy, over-sell.
 4. Buy -> confirmation -> Holdings (live P&L, sort, summary) -> Sell all -> row disappears.
 5. Orders tab: history + balance persist after restart.
+
+<img width="1080" height="2400" alt="WhatsApp Image 2026-12-08 at 18 46 24" src="https://github.com/user-attachments/assets/3684a4ee-a06c-42b0-9ef6-dbd43c84781f" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-08 at 18 46 25" src="https://github.com/user-attachments/assets/7a903d0a-91ba-4c73-b323-87564946be25" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-08 at 18 46 25 (1)" src="https://github.com/user-attachments/assets/abf4bb52-babd-47d0-ac17-cafd471c5a79" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-08 at 18 46 26" src="https://github.com/user-attachments/assets/e8f3aeac-4486-4962-afdc-bf4bc75bd934" />
