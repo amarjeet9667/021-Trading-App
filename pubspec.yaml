@@ -1,0 +1,23 @@
+name: trading_app
+description: Simulated trading app - watchlists, live mock prices, buy/sell ticket and holdings.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^8.1.6 # State management
+  equatable: ^2.0.5 # Value equality for states/entities
+  get_it: ^7.7.0 # Dependency injection
+  shared_preferences: ^2.2.3 # Local persistence
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
