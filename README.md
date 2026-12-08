@@ -1,7 +1,4 @@
-<img width="1080" height="2400" alt="WhatsApp Image 2026-12-08 at 18 46 24" src="https://github.com/user-attachments/assets/7f0b0dce-e13d-4f49-ad60-e098001032b1" />
-<img width="720" height="1600" alt="WhatsApp Image 2026-12-08 at 18 46 25" src="https://github.com/user-attachments/assets/54fddd69-d219-4acf-b9b8-d88fe68a9948" />
-<img width="720" height="1600" alt="WhatsApp Image 2026-12-08 at 18 46 25 (1)" src="https://github.com/user-attachments/assets/3ab1ea3f-7490-49c4-97c1-8377a7f78d76" />
-<img width="720" height="1600" alt="WhatsApp Image 2026-12-08 at 18 46 26" src="https://github.com/user-attachments/assets/44331c02-59ac-40ec-a802-b79d7e52c647" />
+
 # 021 Trading App (Flutter)
 
 Simulated trading app: **Watchlist**, **Live Prices**, **Buy/Sell Ticket**, **Holdings**.
